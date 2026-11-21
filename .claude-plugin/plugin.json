@@ -1,0 +1,15 @@
+{
+  "name": "context-manager",
+  "version": "1.0.0",
+  "description": "Hook-enforced context engineering: offload large tool output to .ctx/, schema-driven compaction, state rehydration after /clear, context-pressure and degradation nudges.",
+  "keywords": [
+    "context",
+    "hooks",
+    "compaction",
+    "tokens"
+  ],
+  "network": {
+    "hosts": []
+  },
+  "license": "MIT"
+}
